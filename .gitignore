@@ -1,0 +1,118 @@
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+env/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+coverage/
+htmlcov/
+*.log
+
+# =========================
+# Jupyter / Notebooks
+# =========================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# =========================
+# Spark
+# =========================
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+
+# Spark output data (never commit data)
+data/
+output/
+warehouse/
+tmp/
+checkpoint/
+
+# =========================
+# Airflow
+# =========================
+airflow.cfg
+airflow.db
+logs/
+plugins/__pycache__/
+
+# =========================
+# Big Data / Data Files
+# =========================
+*.csv
+*.tsv
+*.json
+*.parquet
+*.orc
+*.avro
+*.gz
+*.zip
+
+# =========================
+# Cloud / Secrets
+# =========================
+*.pem
+*.key
+*.crt
+*.jks
+*.p12
+credentials.json
+service-account*.json
+.aws/
+.gcp/
+.azure/
+
+# =========================
+# Terraform (if used)
+# =========================
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+
+# =========================
+# Docker
+# =========================
+*.tar
+docker-compose.override.yml
+
+# =========================
+# Build / Distribution
+# =========================
+dist/
+build/
+*.egg-info/
+
+# =========================
+# Scala / JVM (if Spark Scala used)
+# =========================
+target/
+.project
+.classpath
+.settings/
+*.class
+
+# =========================
+# Logs
+# =========================
+*.out
+*.err
